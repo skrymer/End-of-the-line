@@ -3,10 +3,10 @@ title: "Roma Street to Shorncliffe"
 description: "<One sentence: the line, and what the last stop turned out to be.>"
 date: 2026-12-01
 line: "Shorncliffe line"
-lineCode: "<T#>"
+lineCode: "T4"
 destination: "Shorncliffe"
-cover: "./train-730.jpg"
-coverAlt: "Train 730 at Roma Street platform 7, with Shorncliffe on its destination screen"
+cover: "./shorncliffe-sign.jpg"
+coverAlt: "The T4 Shorncliffe station sign under a blue sky"
 draft: true
 ---
 
@@ -22,11 +22,17 @@ I caught the 9:09 to Shorncliffe from platform 7.
 
 Train 730 pulled in with Shorncliffe on its destination screen.
 
+![Train 730 at platform 7, bound for Shorncliffe](./train-730.jpg)
+
 <Highlights from the window, a photo after each.>
 
 ## Arriving at Shorncliffe
 
-<The station and a first impression, in one or two sentences.>
+Around 40 minutes later the train stopped at Shorncliffe, the end of the T4 line: a small station beside a wide green park.
+
+<First impression of the town.>
+
+![The T4 Shorncliffe station sign](./shorncliffe-sign.jpg)
 
 ## <First thing to do>
 
