@@ -40,7 +40,7 @@ const upcoming = allLines.filter((l) => !ridden.has(l.line));
       {posts.map((post) => (
         <li class="stop ridden">
           <a class="stop-card" href={`${base}posts/${post.id}/`}>
-            <Image src={post.data.cover} alt={post.data.coverAlt} widths={[480, 800, 1200]} sizes="(min-width: 720px) 26rem, 100vw" />
+            <Image src={post.data.cover!} alt={post.data.coverAlt!} widths={[480, 800, 1200]} sizes="(min-width: 720px) 26rem, 100vw" />
             <div class="stop-body">
               <LineBadge code={post.data.lineCode} line={post.data.line} />
               <h2>{post.data.title}</h2>

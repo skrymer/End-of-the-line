@@ -12,9 +12,12 @@ const posts = defineCollection({
       line: z.string(),
       lineCode: z.string(),
       destination: z.string(),
-      cover: image(),
-      coverAlt: z.string(),
+      // Drafts can start without a cover photo; published posts must have one.
+      cover: image().optional(),
+      coverAlt: z.string().optional(),
       draft: z.boolean().default(false),
+    }).refine((d) => d.draft || (d.cover && d.coverAlt), {
+      message: 'Published posts need a cover and coverAlt',
     }),
 });
 
