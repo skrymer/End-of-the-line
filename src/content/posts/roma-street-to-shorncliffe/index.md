@@ -14,7 +14,9 @@ draft: true
 
 ## Along the line
 
-<Departure time and platform. Number of stops, summed up in one line.>
+I caught the 9:09 to Shorncliffe from platform 7.
+
+![Roma Street departures board: the 9:09 to Shorncliffe from platform 7](./departures-board.jpg)
 
 <Highlights from the window, a photo after each.>
 
