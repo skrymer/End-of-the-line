@@ -5,6 +5,8 @@ date: 2026-12-01
 line: "Shorncliffe line"
 lineCode: "<T#>"
 destination: "Shorncliffe"
+cover: "./train-730.jpg"
+coverAlt: "Train 730 at Roma Street platform 7, with Shorncliffe on its destination screen"
 draft: true
 ---
 
@@ -17,6 +19,8 @@ draft: true
 I caught the 9:09 to Shorncliffe from platform 7.
 
 ![Roma Street departures board: the 9:09 to Shorncliffe from platform 7](./departures-board.jpg)
+
+Train 730 pulled in with Shorncliffe on its destination screen.
 
 <Highlights from the window, a photo after each.>
 
