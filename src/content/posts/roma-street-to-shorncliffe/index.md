@@ -23,6 +23,8 @@ Train 730 pulled in with Shorncliffe on its destination screen.
 
 ![Train 730 at platform 7, bound for Shorncliffe](./train-730.jpg)
 
+The ride itself is nothing special. The good part is at the end.
+
 ## Arriving at Shorncliffe
 
 Around 40 minutes later the train stopped at Shorncliffe, the end of the T4 line: a small station beside a wide green park.
