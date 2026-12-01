@@ -87,7 +87,7 @@ I walked back through Hutchison Park to the station, a neat weatherboard buildin
 
 - **Eat:** the coffee stall next to the pier (bring lunch)
 - **Walk:** the coast at low tide from Frank Doyle Park, the pier and the Cliff Street lookout
-- **Relax:** shady lawns at Frank Doyle Park
+- **Relax:** plenty of spots along the waterfront, with shady lawns, playgrounds and picnic areas
 - **Getting there:** about 40 minutes from Roma Street
 
 Not much to buy, but a great day out with plenty of sea breeze.
