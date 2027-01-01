@@ -94,3 +94,10 @@ a:hover { text-decoration-color: var(--ink); }
 .upcoming .name strong { color: var(--ink); font-weight: 600; }
 .upcoming .arrow { color: var(--accent); margin: 0 .15rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Subscribe box, above the footer on every page */
+.subscribe { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.25rem 1.4rem 1.5rem; margin-bottom: 4rem; }
+.subscribe h2 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 .35rem; }
+.subscribe p { margin: 0 0 1rem; color: var(--muted); font-size: 1rem; }
+.subscribe a { display: inline-block; font-family: var(--sans); font-size: .95rem; font-weight: 700; text-decoration: none; color: var(--ink); background: var(--accent); border-radius: 999px; padding: .45rem 1.1rem; }
+.subscribe a:hover { background: var(--ink); color: var(--paper); }

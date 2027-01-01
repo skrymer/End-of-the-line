@@ -1,0 +1,10 @@
+---
+// Feedrabbit emails readers when the feed has something new. They sign up there, so this site never sees an address.
+const feed = new URL(`${import.meta.env.BASE_URL}rss.xml`, Astro.site).href;
+const href = `https://feedrabbit.com/subscriptions/new?url=${encodeURIComponent(feed)}`;
+---
+<aside class="subscribe measure">
+  <h2>New trips by email</h2>
+  <p>Get an email when there's something new. It's free, sent by Feedrabbit, and you can stop any time.</p>
+  <a href={href}>Subscribe by email</a>
+</aside>
